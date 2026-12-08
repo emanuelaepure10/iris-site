@@ -125,6 +125,19 @@ article.legal h2 { font-size: 20px; margin-top: 32px; }
 article.legal .meta { color: var(--muted); margin-top: 0; }
 .fill { background: #fff3c4; padding: 0 4px; border-radius: 4px; }
 
+.lang-menu {
+  margin-left: 22px;
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  cursor: pointer;
+}
+header.top nav { display: flex; align-items: center; flex-wrap: wrap; }
+
 .videos { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .videos figure { margin: 0; }
 .videos video { width: 100%; border-radius: 12px; background: #000; display: block; }

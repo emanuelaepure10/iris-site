@@ -1,0 +1,9 @@
+{
+  "_help": "Fill these in once: every language and page uses them. Then run: python src/build.py",
+  "contact": "[contact e-mail]",
+  "business": "[business form, address, VAT number]",
+  "country": "[country of your registered business]",
+  "address": "[postal address]",
+  "date": "[date]",
+  "payment": "[payment provider]"
+}

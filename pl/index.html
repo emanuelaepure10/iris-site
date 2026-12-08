@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRIS: oprogramowanie dla gabinetu irydologa</title>
+  <meta name="description" content="IRIS porządkuje klientów, wizyty i zdjęcia tęczówki na Twoim własnym komputerze i telefonie. Oprogramowanie do prowadzenia gabinetu i dokumentacji dla irydologów.">
+  <link rel="alternate" hreflang="en" href="../index.html">
+  <link rel="alternate" hreflang="it" href="../it/index.html">
+  <link rel="alternate" hreflang="es" href="../es/index.html">
+  <link rel="alternate" hreflang="fr" href="../fr/index.html">
+  <link rel="alternate" hreflang="de" href="../de/index.html">
+  <link rel="alternate" hreflang="pt" href="../pt/index.html">
+  <link rel="alternate" hreflang="ro" href="../ro/index.html">
+  <link rel="alternate" hreflang="nl" href="../nl/index.html">
+  <link rel="alternate" hreflang="pl" href="../pl/index.html">
+  <link rel="icon" href="../img/iris-logo.png">
+  <link rel="stylesheet" href="../style.css">
+
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="../img/iris-eye.png" alt=""><span>IRIS</span></a>
+    <nav>
+      <a href="#features">Funkcje</a>
+      <a href="#videos">Filmy</a>
+      <a href="#privacy">Prywatność</a>
+      <a href="#get">Pobierz IRIS</a>
+      <a href="terms.html">Warunki licencji</a>
+      <select class="lang-menu" aria-label="Język" onchange="try{localStorage.setItem('irisLang',this.options[this.selectedIndex].text)}catch(e){};location.href=this.value"><option value="../index.html">English</option><option value="../it/index.html">Italiano</option><option value="../es/index.html">Español</option><option value="../fr/index.html">Français</option><option value="../de/index.html">Deutsch</option><option value="../pt/index.html">Português</option><option value="../ro/index.html">Română</option><option value="../nl/index.html">Nederlands</option><option value="../pl/index.html" selected>Polski</option></select>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Twój gabinet irydologiczny, uporządkowany.</h1>
+      <p class="lead">IRIS trzyma klientów, wizyty, zdjęcia tęczówki i terminy w jednym miejscu, na Twoim własnym komputerze i telefonie. Nic nie trafia do chmury.</p>
+      <a class="button" href="#get">Pobierz IRIS</a>
+      <a class="button ghost" href="#features">Zobacz, co potrafi</a>
+    </div>
+    <img src="../img/desktop-compare.jpg" alt="Porównanie dwóch wizyt z mapą na obu zdjęciach">
+  </div>
+
+  <section id="features">
+    <h2>Wszystko, czego potrzebuje wizyta</h2>
+    <p class="sub">Od pierwszego terminu, przez raport dla klienta, aż po wizytę kontrolną kilka miesięcy później.</p>
+    <div class="features">
+      <div class="card"><h3>Klienci i wizyty</h3><p>Dane klienta, notatki, zalecenia i produkty spożywcze przy każdej wizycie, z szablonami tekstów, które często piszesz.</p></div>
+      <div class="card"><h3>Zdjęcia tęczówki</h3><p>Sfotografuj oboje oczu kamerą przy komputerze, z pliku lub telefonem i zachowaj zdjęcia przy wizycie.</p></div>
+      <div class="card"><h3>Mapy irydologiczne</h3><p>Nałóż mapę na zdjęcie (Jensen, Pesek, Angerer i inne albo własną) i czytaj nazwy stref, przesuwając kursor po tęczówce.</p></div>
+      <div class="card"><h3>Porównywanie wizyt</h3><p>Dwie wizyty obok siebie, z tą samą mapą na obu, albo jedno oko przez wszystkie wizyty.</p></div>
+      <div class="card"><h3>Obserwacje</h3><p>Zaznacz na tęczówce to, co widzisz, dopisz notatkę i śledź ją od wizyty do wizyty.</p></div>
+      <div class="card"><h3>Kalendarz i kontrole</h3><p>Terminy oraz przypomnienie, gdy zbliża się kolejna wizyta klienta.</p></div>
+      <div class="card"><h3>Raporty z wizyt</h3><p>PDF z danymi gabinetu, logo, podpisem i opisanymi zdjęciami.</p></div>
+      <div class="card"><h3>Komputer i telefon</h3><p>Aplikacja na Windows i aplikacja na Androida, zsynchronizowane przez Twoje Wi-Fi. Dziewięć języków.</p></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="shots">
+      <img src="../img/desktop-patients.jpg" alt="Lista klientów z przypomnieniami o kontrolach">
+      <div class="phones">
+        <img src="../img/phone-home.jpg" alt="IRIS na telefonie: strona główna">
+        <img src="../img/phone-analysis.jpg" alt="IRIS na telefonie: zdjęcie tęczówki z mapą">
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" style="padding-top:0">
+    <h2>Zobacz IRIS w działaniu</h2>
+    <p class="sub">Krótka prezentacja każdej aplikacji, z napisami.
+      <span class="lang-switch">Napisy:
+        <button type="button" data-lang="en" class="on">English</button>
+        <button type="button" data-lang="it">Italiano</button></span></p>
+    <div class="videos">
+      <figure>
+        <video controls preload="none" playsinline poster="../video/computer-en.jpg" data-name="computer">
+          <source src="../video/computer-en.mp4" type="video/mp4">
+        </video>
+        <figcaption>Na komputerze · 3:37</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="none" playsinline poster="../video/phone-en.jpg" data-name="phone">
+          <source src="../video/phone-en.mp4" type="video/mp4">
+        </video>
+        <figcaption>Na telefonie · 2:39</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="purpose">
+    <div class="notice">
+      <strong>Czym jest IRIS, a czym nie jest</strong>
+      IRIS to oprogramowanie do prowadzenia gabinetu i dokumentacji dla irydologów. Pomaga prowadzić dokumentację klientów i wizyt. Nie stawia diagnoz, nie jest wyrobem medycznym i nie zastępuje porady lekarza. Mapy przedstawiają tradycyjne odniesienia irydologii; to, co piszesz i zalecasz, pozostaje Twoją zawodową odpowiedzialnością.
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>Dane Twoich klientów zostają u Ciebie</h2>
+    <p class="sub">Karty klientów to dane o zdrowiu. IRIS przechowuje je wyłącznie na Twoich urządzeniach: zaszyfrowana baza danych na telefonie, opcjonalne hasło na komputerze, automatyczne kopie zapasowe w wybranym folderze. Komputer i telefon komunikują się bezpośrednio przez Twoje Wi-Fi. Nigdy nie otrzymujemy danych Twoich klientów. Jedyne, o co IRIS pyta internet, to czy jest nowa wersja. <a href="privacy.html">Polityka prywatności</a></p>
+  </section>
+
+  <section id="get" style="background: var(--cream)">
+    <h2>Pobierz IRIS</h2>
+    <p class="sub">IRIS jest testowany przez niewielką grupę praktyków. Ceny i pliki do pobrania pojawią się tu wkrótce. Aby dołączyć do testów, napisz na <span class="fill">[contact e-mail]</span>.</p>
+    <div class="features">
+      <div class="card"><h3>Komputer</h3><p>Windows 10 lub 11. Bezpłatny okres próbny 30 dni.</p></div>
+      <div class="card"><h3>Telefon</h3><p>Android 7 lub nowszy. Działa samodzielnie lub sparowany z komputerem.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="terms.html">Warunki licencji</a>
+    <a href="privacy.html">Polityka prywatności</a>
+    <span>© 2026 Emanuela Epure</span>
+  </footer>
+  <script>
+    document.querySelectorAll('.lang-switch button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.lang-switch button').forEach(function (o) { o.classList.toggle('on', o === b); });
+        document.querySelectorAll('video[data-name]').forEach(function (v) {
+          var base = '../video/' + v.dataset.name + '-' + b.dataset.lang;
+          v.pause();
+          v.poster = base + '.jpg';
+          v.querySelector('source').src = base + '.mp4';
+          v.load();
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

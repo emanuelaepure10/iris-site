@@ -5,26 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IRIS: practice software for iridologists</title>
   <meta name="description" content="IRIS keeps your clients, visits and iris photos in order, on your own computer and phone. Practice-management and documentation software for iridologists.">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="it" href="it/index.html">
+  <link rel="alternate" hreflang="es" href="es/index.html">
+  <link rel="alternate" hreflang="fr" href="fr/index.html">
+  <link rel="alternate" hreflang="de" href="de/index.html">
+  <link rel="alternate" hreflang="pt" href="pt/index.html">
+  <link rel="alternate" hreflang="ro" href="ro/index.html">
+  <link rel="alternate" hreflang="nl" href="nl/index.html">
+  <link rel="alternate" hreflang="pl" href="pl/index.html">
   <link rel="icon" href="img/iris-logo.png">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // First visit: the visitor's own language, when the site has it (a choice in the menu wins).
+    (function () {
+      try {
+        if (localStorage.getItem('irisLang')) return;
+        var l = (navigator.language || 'en').slice(0, 2).toLowerCase();
+        if (["it", "es", "fr", "de", "pt", "ro", "nl", "pl"].indexOf(l) >= 0) location.replace(l + '/index.html');
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="./"><img src="img/iris-eye.png" alt=""><span>IRIS</span></a>
+    <a class="brand" href="index.html"><img src="img/iris-eye.png" alt=""><span>IRIS</span></a>
     <nav>
       <a href="#features">Features</a>
       <a href="#videos">Videos</a>
       <a href="#privacy">Privacy</a>
       <a href="#get">Get IRIS</a>
       <a href="terms.html">Licence terms</a>
+      <select class="lang-menu" aria-label="Language" onchange="try{localStorage.setItem('irisLang',this.options[this.selectedIndex].text)}catch(e){};location.href=this.value"><option value="index.html" selected>English</option><option value="it/index.html">Italiano</option><option value="es/index.html">Español</option><option value="fr/index.html">Français</option><option value="de/index.html">Deutsch</option><option value="pt/index.html">Português</option><option value="ro/index.html">Română</option><option value="nl/index.html">Nederlands</option><option value="pl/index.html">Polski</option></select>
     </nav>
   </header>
 
   <div class="hero">
     <div>
       <h1>Your iridology practice, organised.</h1>
-      <p class="lead">IRIS keeps your clients, visits, iris photos and appointments in one place,
-        on your own computer and phone. Nothing goes to the cloud.</p>
+      <p class="lead">IRIS keeps your clients, visits, iris photos and appointments in one place, on your own computer and phone. Nothing goes to the cloud.</p>
       <a class="button" href="#get">Get IRIS</a>
       <a class="button ghost" href="#features">See what it does</a>
     </div>
@@ -33,8 +52,7 @@
 
   <section id="features">
     <h2>Everything a visit needs</h2>
-    <p class="sub">From the first appointment to the report you hand to the client, and the follow-up
-      visit months later.</p>
+    <p class="sub">From the first appointment to the report you hand to the client, and the follow-up visit months later.</p>
     <div class="features">
       <div class="card"><h3>Clients and visits</h3><p>Client details, notes, recommendations and foods for every visit, with templates for the texts you write often.</p></div>
       <div class="card"><h3>Iris photos</h3><p>Take both eyes with a camera on the computer, from a file, or with your phone, and keep them with the visit.</p></div>
@@ -82,26 +100,18 @@
   <section id="purpose">
     <div class="notice">
       <strong>What IRIS is, and what it is not</strong>
-      IRIS is practice-management and documentation software for iridologists. It helps you keep
-      records of your clients and visits. It does not make diagnoses, it is not a medical device,
-      and it does not replace the advice of a doctor. The charts show traditional iridology
-      references; what you write and recommend remains your own professional responsibility.
+      IRIS is practice-management and documentation software for iridologists. It helps you keep records of your clients and visits. It does not make diagnoses, it is not a medical device, and it does not replace the advice of a doctor. The charts show traditional iridology references; what you write and recommend remains your own professional responsibility.
     </div>
   </section>
 
   <section id="privacy">
     <h2>Your clients' data stays with you</h2>
-    <p class="sub">Client records are health data. IRIS keeps them only on your own devices: an
-      encrypted database on the phone, an optional password on the computer, automatic backups to a
-      folder you choose. The computer and the phone talk to each other directly over your Wi-Fi.
-      We never receive your clients' data. The only thing IRIS asks the internet is whether a new
-      version is available. <a href="privacy.html">Privacy policy</a></p>
+    <p class="sub">Client records are health data. IRIS keeps them only on your own devices: an encrypted database on the phone, an optional password on the computer, automatic backups to a folder you choose. The computer and the phone talk to each other directly over your Wi-Fi. We never receive your clients' data. The only thing IRIS asks the internet is whether a new version is available. <a href="privacy.html">Privacy policy</a></p>
   </section>
 
   <section id="get" style="background: var(--cream)">
     <h2>Get IRIS</h2>
-    <p class="sub">IRIS is in testing with a small group of practitioners. Prices and downloads will
-      appear here soon. To join the test, write to <span class="fill">[contact e-mail]</span>.</p>
+    <p class="sub">IRIS is in testing with a small group of practitioners. Prices and downloads will appear here soon. To join the test, write to <span class="fill">[contact e-mail]</span>.</p>
     <div class="features">
       <div class="card"><h3>Computer</h3><p>Windows 10 or 11. Free 30-day trial.</p></div>
       <div class="card"><h3>Phone</h3><p>Android 7 or newer. Works alone or paired with the computer.</p></div>
@@ -127,5 +137,6 @@
       });
     });
   </script>
+
 </body>
 </html>

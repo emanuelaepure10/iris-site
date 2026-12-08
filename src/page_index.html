@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+{{alternates}}
+  <link rel="icon" href="{{root}}img/iris-logo.png">
+  <link rel="stylesheet" href="{{root}}style.css">
+{{autolang}}
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="{{root}}img/iris-eye.png" alt=""><span>IRIS</span></a>
+    <nav>
+      <a href="#features">{{nav_features}}</a>
+      <a href="#videos">{{nav_videos}}</a>
+      <a href="#privacy">{{nav_privacy}}</a>
+      <a href="#get">{{nav_get}}</a>
+      <a href="terms.html">{{nav_terms}}</a>
+{{langmenu}}
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>{{hero_h1}}</h1>
+      <p class="lead">{{hero_lead}}</p>
+      <a class="button" href="#get">{{btn_get}}</a>
+      <a class="button ghost" href="#features">{{btn_see}}</a>
+    </div>
+    <img src="{{root}}img/desktop-compare.jpg" alt="{{alt_compare}}">
+  </div>
+
+  <section id="features">
+    <h2>{{feat_h2}}</h2>
+    <p class="sub">{{feat_sub}}</p>
+    <div class="features">
+      <div class="card"><h3>{{f1_h}}</h3><p>{{f1_p}}</p></div>
+      <div class="card"><h3>{{f2_h}}</h3><p>{{f2_p}}</p></div>
+      <div class="card"><h3>{{f3_h}}</h3><p>{{f3_p}}</p></div>
+      <div class="card"><h3>{{f4_h}}</h3><p>{{f4_p}}</p></div>
+      <div class="card"><h3>{{f5_h}}</h3><p>{{f5_p}}</p></div>
+      <div class="card"><h3>{{f6_h}}</h3><p>{{f6_p}}</p></div>
+      <div class="card"><h3>{{f7_h}}</h3><p>{{f7_p}}</p></div>
+      <div class="card"><h3>{{f8_h}}</h3><p>{{f8_p}}</p></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="shots">
+      <img src="{{root}}img/desktop-patients.jpg" alt="{{alt_patients}}">
+      <div class="phones">
+        <img src="{{root}}img/phone-home.jpg" alt="{{alt_phone_home}}">
+        <img src="{{root}}img/phone-analysis.jpg" alt="{{alt_phone_chart}}">
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" style="padding-top:0">
+    <h2>{{vid_h2}}</h2>
+    <p class="sub">{{vid_sub}}
+      <span class="lang-switch">{{vid_captions}}
+        <button type="button" data-lang="en"{{vid_en_on}}>English</button>
+        <button type="button" data-lang="it"{{vid_it_on}}>Italiano</button></span></p>
+    <div class="videos">
+      <figure>
+        <video controls preload="none" playsinline poster="{{root}}video/computer-{{vid_lang}}.jpg" data-name="computer">
+          <source src="{{root}}video/computer-{{vid_lang}}.mp4" type="video/mp4">
+        </video>
+        <figcaption>{{vid_computer}} · 3:37</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="none" playsinline poster="{{root}}video/phone-{{vid_lang}}.jpg" data-name="phone">
+          <source src="{{root}}video/phone-{{vid_lang}}.mp4" type="video/mp4">
+        </video>
+        <figcaption>{{vid_phone}} · 2:39</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="purpose">
+    <div class="notice">
+      <strong>{{purpose_h}}</strong>
+      {{purpose_p}}
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>{{privacy_h2}}</h2>
+    <p class="sub">{{privacy_p}} <a href="privacy.html">{{footer_privacy}}</a></p>
+  </section>
+
+  <section id="get" style="background: var(--cream)">
+    <h2>{{get_h2}}</h2>
+    <p class="sub">{{get_p}}</p>
+    <div class="features">
+      <div class="card"><h3>{{get_pc_h}}</h3><p>{{get_pc_p}}</p></div>
+      <div class="card"><h3>{{get_phone_h}}</h3><p>{{get_phone_p}}</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="terms.html">{{footer_terms}}</a>
+    <a href="privacy.html">{{footer_privacy}}</a>
+    <span>© 2026 Emanuela Epure</span>
+  </footer>
+  <script>
+    document.querySelectorAll('.lang-switch button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.lang-switch button').forEach(function (o) { o.classList.toggle('on', o === b); });
+        document.querySelectorAll('video[data-name]').forEach(function (v) {
+          var base = '{{root}}video/' + v.dataset.name + '-' + b.dataset.lang;
+          v.pause();
+          v.poster = base + '.jpg';
+          v.querySelector('source').src = base + '.mp4';
+          v.load();
+        });
+      });
+    });
+  </script>
+{{langscript}}
+</body>
+</html>
