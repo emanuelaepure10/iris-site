@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRIS: practice software for iridologists</title>
+  <meta name="description" content="IRIS keeps your clients, visits and iris photos in order, on your own computer and phone. Practice-management and documentation software for iridologists.">
+  <link rel="icon" href="img/iris-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="img/iris-logo.png" alt="">IRIS</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#videos">Videos</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#get">Get IRIS</a>
+      <a href="terms.html">Licence terms</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Your iridology practice, organised.</h1>
+      <p class="lead">IRIS keeps your clients, visits, iris photos and appointments in one place,
+        on your own computer and phone. Nothing goes to the cloud.</p>
+      <a class="button" href="#get">Get IRIS</a>
+      <a class="button ghost" href="#features">See what it does</a>
+    </div>
+    <img src="img/desktop-compare.jpg" alt="Comparing two visits with a chart over both photos">
+  </div>
+
+  <section id="features">
+    <h2>Everything a visit needs</h2>
+    <p class="sub">From the first appointment to the report you hand to the client, and the follow-up
+      visit months later.</p>
+    <div class="features">
+      <div class="card"><h3>Clients and visits</h3><p>Client details, notes, recommendations and foods for every visit, with templates for the texts you write often.</p></div>
+      <div class="card"><h3>Iris photos</h3><p>Take both eyes with a camera on the computer, from a file, or with your phone, and keep them with the visit.</p></div>
+      <div class="card"><h3>Iridology charts</h3><p>Lay a chart over the photo (Jensen, Pesek, Angerer and more, or your own) and read the zone names as you move over the iris.</p></div>
+      <div class="card"><h3>Compare visits</h3><p>Two visits side by side, with the same chart over both, or one eye along all visits.</p></div>
+      <div class="card"><h3>Findings</h3><p>Pin what you observe on the iris, write a note, and follow it from visit to visit.</p></div>
+      <div class="card"><h3>Calendar and follow-ups</h3><p>Appointments, and a reminder when a client's next visit is due.</p></div>
+      <div class="card"><h3>Visit reports</h3><p>A PDF with your practice details, logo, signature and the annotated photos.</p></div>
+      <div class="card"><h3>Computer and phone</h3><p>Windows app and Android app, kept in step over your own Wi-Fi. Nine languages.</p></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="shots">
+      <img src="img/desktop-patients.jpg" alt="The client list with follow-up reminders">
+      <div class="phones">
+        <img src="img/phone-home.jpg" alt="IRIS on the phone: Home">
+        <img src="img/phone-analysis.jpg" alt="IRIS on the phone: an iris photo with a chart">
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" style="padding-top:0">
+    <h2>See IRIS at work</h2>
+    <p class="sub">A short tour of each app, with captions.
+      <span class="lang-switch">Captions in
+        <button type="button" data-lang="en" class="on">English</button>
+        <button type="button" data-lang="it">Italiano</button></span></p>
+    <div class="videos">
+      <figure>
+        <video controls preload="none" playsinline poster="video/computer-en.jpg" data-name="computer">
+          <source src="video/computer-en.mp4" type="video/mp4">
+        </video>
+        <figcaption>On the computer · 3:37</figcaption>
+      </figure>
+      <figure>
+        <video controls preload="none" playsinline poster="video/phone-en.jpg" data-name="phone">
+          <source src="video/phone-en.mp4" type="video/mp4">
+        </video>
+        <figcaption>On the phone · 2:39</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="purpose">
+    <div class="notice">
+      <strong>What IRIS is, and what it is not</strong>
+      IRIS is practice-management and documentation software for iridologists. It helps you keep
+      records of your clients and visits. It does not make diagnoses, it is not a medical device,
+      and it does not replace the advice of a doctor. The charts show traditional iridology
+      references; what you write and recommend remains your own professional responsibility.
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>Your clients' data stays with you</h2>
+    <p class="sub">Client records are health data. IRIS keeps them only on your own devices: an
+      encrypted database on the phone, an optional password on the computer, automatic backups to a
+      folder you choose. The computer and the phone talk to each other directly over your Wi-Fi.
+      We never receive your clients' data. The only thing IRIS asks the internet is whether a new
+      version is available. <a href="privacy.html">Privacy policy</a></p>
+  </section>
+
+  <section id="get" style="background: var(--cream)">
+    <h2>Get IRIS</h2>
+    <p class="sub">IRIS is in testing with a small group of practitioners. Prices and downloads will
+      appear here soon. To join the test, write to <span class="fill">[contact e-mail]</span>.</p>
+    <div class="features">
+      <div class="card"><h3>Computer</h3><p>Windows 10 or 11. Free 30-day trial.</p></div>
+      <div class="card"><h3>Phone</h3><p>Android 7 or newer. Works alone or paired with the computer.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="terms.html">Licence terms</a>
+    <a href="privacy.html">Privacy policy</a>
+    <span>© 2026 Emanuela Epure</span>
+  </footer>
+  <script>
+    document.querySelectorAll('.lang-switch button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.lang-switch button').forEach(function (o) { o.classList.toggle('on', o === b); });
+        document.querySelectorAll('video[data-name]').forEach(function (v) {
+          var base = 'video/' + v.dataset.name + '-' + b.dataset.lang;
+          v.pause();
+          v.poster = base + '.jpg';
+          v.querySelector('source').src = base + '.mp4';
+          v.load();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
