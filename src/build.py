@@ -57,7 +57,7 @@ def fill(template, values):
 
 def lang_menu(lang, page, label):
     options = ''.join('<option value="%s"%s>%s</option>' % (
-        link(lang, l, page), ' selected' if l == lang else '', NAMES[l]) for l in LANGS)
+        link(lang, l, page), ' selected' if l == lang else '', l.upper() + ' · ' + NAMES[l]) for l in LANGS)
     return ('      <select class="lang-menu" aria-label="%s" '
             'onchange="try{localStorage.setItem(\'irisLang\',this.options[this.selectedIndex].text)}catch(e){};'
             'location.href=this.value">%s</select>') % (html.escape(label), options)
